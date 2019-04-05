@@ -1,0 +1,3 @@
+El desarrollo de Scrabble se abarca básicamente en dos partes: la interfaz gráfica del usuario, el servidor lógico y la comunicación cliente-servidor.
+La interfaz de usuario debe dividirse a su vez en dos secciones primordiales: los menús y la pantalla de juego principal. En los menús se debe captar el apodo que el usuario elija y crear, o bien unirse, a una partida. Una vez en la partida, en la pantalla de juego principal, el usuario debe ser capaz de, a través de interacción al hacer click, mover
+e
