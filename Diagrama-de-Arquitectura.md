@@ -1,1 +1,1 @@
-Link Temporal: https://drive.google.com/open?id=11cDmk5WGitJeu8Ncpa9QhxNtNSVqFerd
+![](https://github.com/AlvaroVargasM/Scrabble/blob/master/ImagesWiki/Architecture_Diagram.png)
