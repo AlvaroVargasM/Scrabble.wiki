@@ -22,3 +22,9 @@ Si la palabra no fue expandida, se toma word y se revisa si tiene alguna conexi�
 Si se le pasa una lista con coordenadas de nodo [1,0][1,1] se revisará su orientación, que en este caso es horizontal entonces el método revisaria [0,0][0,1] y [2,0][2,1], si encuentra información en al menos uno  de estos _Tile_, recordemos que la revisa con el contexto de _GameBoard_, devuelve verdadero en el caso que no significa que la _LinkedList_ no está conectada. Si la linked que no se expandió si tiene alguna conexión se le verifica su gramática y si su esta es permitida response se vuelve “1,” seguido de los puntos de word, en el caso de que no tenga conexión o una gramática permitida response cambia a “0”.
 
 ***
+
+## Organizer
+
+Organizer es una clase cuyo objetivo es reducir el tiempo que tardará el programa en encontrar si una palabra se encuentra en el diccionario global. Este se genera al mismo tiempo que se inicia el servidor y se mantiene constante a lo largo de la vida de este. El proceso que sigue el organizer es bastante sencillo. Este enfoque sacrifica rendimiento por espacio de la siguiete manera. Primero se comienza por leer el diccionario desde el principio y ir acomodando las palabras en una lista enlazada que pertenezcan a la misma letra de tal manera que las que tienen menor cantidad de letras este en el primer lugar. Segundo se procese a crear un nuevo diccionario con las palabras de esa letra y en paralelo se crea tambien un archivo chart el cual tiene la informacion para encontrar las palabras con "n" letras con su posicion inicial en el diccionario y posicion final en este. Todo este proceso con el fin de volver la busqueda binaria más rápida.
+
+
