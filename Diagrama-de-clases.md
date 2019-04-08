@@ -1,1 +1,1 @@
-![](https://www.draw.io/#G1_FNMvpwJwwC1HZY63pZoY2xITzFcPgyP)
+![](https://github.com/AlvaroVargasM/Scrabble/blob/master/ImagesWiki/Class_Diagram.png)
